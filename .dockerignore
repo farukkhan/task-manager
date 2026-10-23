@@ -1,0 +1,15 @@
+# Dependencies and build output are recreated inside the image
+**/node_modules
+**/dist
+# Stale build info would make `tsc -b` think everything is up to date and skip emitting dist
+**/*.tsbuildinfo
+
+# Secrets and local config
+.env
+.env.*
+
+# VCS, IDE and tooling
+.git
+.vs
+.vscode
+.claude
