@@ -1,6 +1,7 @@
+import "reflect-metadata";
+import { inject, injectable } from "tsyringe";
 import { Request, Response } from "express";
 import { ILogger, TaskService } from "@task-manager/application";
-import { inject, injectable } from "tsyringe";
 import { TaskIdParamDto } from "../dtos/TaskIdParamDto";
 import { CreateTaskDto } from "../dtos/CreateTaskDto";
 import { UpdateTaskDto } from "../dtos/UpdateTaskDto";

@@ -8,19 +8,11 @@
       "runtimeExecutable": "npx",
       "runtimeArgs": [
         "tsx",
+        "--preserve-symlinks",
         "--tsconfig",
         "packages/presentation/tsconfig.json",
         "packages/presentation/src/app.ts"
       ],
-      "console": "integratedTerminal",
-      "skipFiles": ["<node_internals>/**"]
-    },
-    {
-      "name": "Debug TaskService Tests",
-      "type": "node",
-      "request": "launch",
-      "program": "${workspaceFolder}/node_modules/vitest/vitest.mjs",
-      "args": ["run", "packages/application/tests/TaskService.test.ts"],
       "console": "integratedTerminal",
       "skipFiles": ["<node_internals>/**"]
     }

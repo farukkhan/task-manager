@@ -39,7 +39,9 @@ coverage/
 .vitest/
 .jest/
 
-#Claude
+#Terraform
+.terraform/
+*.tfstate*.
 
 
 # IDE and Editor Directories
@@ -75,3 +77,4 @@ Thumbs.db
 .nuxt/
 .svelte-kit/
 .turbo/
+

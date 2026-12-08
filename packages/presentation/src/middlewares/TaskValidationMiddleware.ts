@@ -27,7 +27,7 @@ export class TaskValidationMiddleware {
   }
 
   validateCreateTask(req: Request, res: Response, next: NextFunction) {
-    const { title } = req.body;
+    const { title } = req.body ?? {};
 
     const titleValidation = TaskValidator.validateTitle(title);
 
@@ -55,8 +55,8 @@ export class TaskValidationMiddleware {
     }
 
     const updateValidation = TaskValidator.validateUpdateData(
-      req.body.title,
-      req.body.completed,
+      req.body?.title,
+      req.body?.completed,
     );
 
     if (!updateValidation.isValid) {

@@ -59,6 +59,10 @@ app.delete(
   },
 );
 
+app.use((req: Request, res: Response) => {
+  res.status(404).json({ error: "Route not found" });
+});
+
 app.use(errorHandler.handler.bind(errorHandler));
 
 app.listen(3000, () => {
