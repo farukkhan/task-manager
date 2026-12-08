@@ -11,7 +11,7 @@
         "--preserve-symlinks",
         "--tsconfig",
         "packages/presentation/tsconfig.json",
-        "packages/presentation/src/app.ts"
+        "packages/presentation/src/server.ts"
       ],
       "console": "integratedTerminal",
       "skipFiles": ["<node_internals>/**"]

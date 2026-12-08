@@ -39,4 +39,4 @@ COPY --from=build /app/packages/presentation/dist packages/presentation/dist
 USER node
 
 EXPOSE 3000
-CMD ["node", "packages/presentation/dist/app.js"]
+CMD ["node", "packages/presentation/dist/server.js"]

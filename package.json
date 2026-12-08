@@ -8,7 +8,7 @@
     "test": "vitest",
     "clean": "tsc -b --clean",
     "build": "tsc -b",
-    "dev": "tsx --tsconfig packages/presentation/tsconfig.json packages/presentation/src/app.ts",
+    "dev": "tsx --tsconfig packages/presentation/tsconfig.json packages/presentation/src/server.ts",
     "db:migrate": "prisma migrate deploy",
     "db:migrate:test": "dotenv -e .env.test -- prisma migrate deploy",
     "setup": "npm run db:migrate && npm run db:migrate:test"
