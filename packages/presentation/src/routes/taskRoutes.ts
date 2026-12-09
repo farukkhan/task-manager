@@ -26,7 +26,7 @@ export function createTaskRoutes(): Router {
   );
 
   router.post(
-    "",
+    "/",
     taskValidationMiddleware.validateCreateTask.bind(taskValidationMiddleware),
     async (req: Request, res: Response) => {
       const createTaskDto = res.locals.params as CreateTaskDto;
