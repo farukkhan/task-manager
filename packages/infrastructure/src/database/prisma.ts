@@ -15,3 +15,7 @@ const adapter = new PrismaPg({
 export const prisma = new PrismaClient({
   adapter,
 });
+
+export async function disconnectDatabase(): Promise<void> {
+  await prisma.$disconnect();
+}
