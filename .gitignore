@@ -44,6 +44,9 @@ coverage/
 *.tfstate
 *.tfstate.*
 *.tfvars
+!infra/env/dev.tfvars
+!infra/env/test.tfvars
+!infra/env/prod.tfvars
 
 
 # IDE and Editor Directories

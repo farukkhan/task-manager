@@ -8,6 +8,15 @@ terraform {
       version = "~> 4.0"            # >= 4.0, < 5.0  ≈ NuGet [4.0, 5.0)
     }
   }
+
+  # Partial configuration: the key comes from env/<environment>.backend.hcl
+  # at `terraform init`, because backend blocks can't use variables.
+  backend "azurerm" {
+    resource_group_name  = "rg-tfstate"
+    storage_account_name = "sttfstatefaruk01"
+    container_name       = "tfstate"
+    use_azuread_auth     = true
+  }
 }
 
 provider "azurerm" {
@@ -17,3 +26,5 @@ provider "azurerm" {
   # Required since azurerm 4.0; value comes from terraform.tfvars
   subscription_id = var.subscription_id
 }
+
+ 

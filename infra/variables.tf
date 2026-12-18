@@ -19,7 +19,6 @@ variable "project" {
 variable "environment" {
   description = "Deployment environment, used as a resource name suffix"
   type        = string
-  default     = "dev"
 
   validation {
     condition     = contains(["dev", "test", "prod"], var.environment)
