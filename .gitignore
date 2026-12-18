@@ -41,7 +41,9 @@ coverage/
 
 #Terraform
 .terraform/
-*.tfstate*.
+*.tfstate
+*.tfstate.*
+*.tfvars
 
 
 # IDE and Editor Directories
